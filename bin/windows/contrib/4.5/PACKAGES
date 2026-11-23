@@ -107,9 +107,9 @@ Archs: x64
 
 Package: BiocStyle
 Version: 2.41.0
-Imports: bookdown, knitr (>= 1.30), rmarkdown (>= 1.2), stats, utils,
+Imports: bookdown, knitr (>= 1.30), rmarkdown (>= 2.18), stats, utils,
         yaml, BiocManager
-Suggests: BiocGenerics, RUnit, htmltools
+Suggests: BiocGenerics, RUnit, htmltools, quarto
 License: Artistic-2.0
 
 Package: bit
@@ -196,6 +196,21 @@ Suggests: brand.yml, bsicons, curl, fontawesome, future, ggplot2,
         (>= 1.11.1.9000), testthat, thematic, tools, utils, withr, yaml
 License: MIT + file LICENSE
 
+Package: butcher
+Version: 0.4.0
+Depends: R (>= 4.1.0)
+Imports: cli (>= 3.3.0), lobstr (>= 1.1.2), methods, purrr (>= 0.3.4),
+        rlang (>= 1.0.2), tibble (>= 3.1.7), utils, vctrs (>= 0.4.1)
+Suggests: C50, caret, censored, ClusterR, clustMixType, covr, dbarts,
+        ddalpha, dplyr, e1071, earth, flexsurv, fs, ipred, kernlab,
+        kknn, klaR, knitr, MASS, mda, mgcv, modeldata, nnet, parsnip
+        (>= 1.3.3), pkgload, pls, QSARdata, randomForest, ranger, RANN,
+        recipes (>= 0.2.0), rmarkdown, rpart, rsample, RSpectra,
+        sparklyr, survival (>= 3.2-10), tabnet, testthat (>= 3.0.0),
+        torch, TH.data, tune, usethis (>= 1.5.0), workflowsets, xgboost
+        (>= 1.3.2.1), xrf
+License: MIT + file LICENSE
+
 Package: ca
 Version: 0.72
 Depends: R (>= 3.0.0)
@@ -234,16 +249,17 @@ License: GPL (>= 2)
 Archs: x64
 
 Package: caret
-Version: 7.0-1
-Depends: ggplot2, lattice (>= 0.20), R (>= 3.2.0)
-Imports: e1071, foreach, grDevices, methods, ModelMetrics (>= 1.2.2.2),
-        nlme, plyr, pROC, recipes (>= 0.1.10), reshape2, stats, stats4,
-        utils, withr (>= 2.0.0)
-Suggests: BradleyTerry2, covr, Cubist, dplyr, earth (>= 2.2-3),
-        ellipse, fastICA, gam (>= 1.15), ipred, kernlab, klaR, knitr,
-        MASS, Matrix, mda, mgcv, mlbench, MLmetrics, nnet, pamr, party
-        (>= 0.9-99992), pls, proxy, randomForest, RANN, rmarkdown,
-        rpart, spls, superpc, testthat (>= 0.9.1), themis (>= 0.1.3)
+Version: 7.1-0
+Depends: ggplot2, lattice (>= 0.20), R (>= 4.1)
+Imports: cli, e1071, foreach, grDevices, methods, nlme, plyr, recipes
+        (>= 0.1.10), reshape2, stats, stats4, utils, vctrs, withr (>=
+        2.0.0), yardstick (>= 1.4.0)
+Suggests: BiocManager, BradleyTerry2, C50, covr, Cubist, dplyr, earth
+        (>= 2.2-3), ellipse, fastICA, gam (>= 1.15), gbm, ipred,
+        kernlab, klaR, knitr, MASS, Matrix, mda, mgcv, mlbench, nnet,
+        pamr, party (>= 0.9-99992), pls, proxy, randomForest, RANN,
+        rmarkdown, rpart, RRF, spls, superpc, testthat (>= 3.0.0),
+        themis (>= 0.1.3), xgboost (>= 3.0.0)
 License: GPL (>= 2)
 Archs: x64
 
@@ -434,6 +450,19 @@ Enhances: slam (>= 0.1.32), Matrix
 License: BSD 2-clause License + file LICENSE
 Archs: x64
 
+Package: covr
+Version: 4.0.0
+Depends: methods, R (>= 4.1.0)
+Imports: cli (>= 2.5.0), curl, digest, grDevices, httr2 (>= 1.0.4),
+        jsonlite, rex, rlang, stats, sys (>= 3.0), utils, withr (>=
+        1.0.2), yaml
+Suggests: box (>= 1.2.0), callr, compiler, covr, htmltools, knitr,
+        memoise, parallel, pkgbuild, pkgload, R6, rmarkdown, rstudioapi
+        (>= 0.2), S7 (>= 0.2.0), shiny, shinytest2, testthat (>=
+        3.0.0), xml2 (>= 1.0.0)
+License: MIT + file LICENSE
+Archs: x64
+
 Package: cpp11
 Version: 0.5.5
 Depends: R (>= 4.0.0)
@@ -496,7 +525,7 @@ Suggests: adbcdrivermanager, adbcsqlite, adbi, bit64, covr, knitr,
 License: MIT + file LICENSE
 
 Package: dbscan
-Version: 1.2.7
+Version: 1.3.0
 Depends: R (>= 4.3.0)
 Imports: generics, graphics, Rcpp (>= 1.0.11), stats
 LinkingTo: Rcpp
@@ -542,8 +571,25 @@ Depends: R (>= 2.01), shape
 Imports: stats, graphics
 License: GPL (>= 2)
 
+Package: dials
+Version: 1.4.5
+Depends: R (>= 4.1), scales (>= 1.3.0)
+Imports: cli, DiceDesign, dplyr (>= 0.8.5), glue, hardhat (>= 1.1.0),
+        lifecycle, pillar, purrr, rlang (>= 1.1.0), sfd, tibble, tidyr,
+        tidyselect, utils, vctrs (>= 0.3.8), withr
+Suggests: covr, ggplot2, kernlab, knitr, rmarkdown, rpart, testthat (>=
+        3.1.9), xml2
+License: MIT + file LICENSE
+
+Package: DiceDesign
+Version: 1.10
+Depends: R (>= 2.10)
+Suggests: rgl, randtoolbox, lattice
+License: GPL-3
+Archs: x64
+
 Package: diffobj
-Version: 0.3.9
+Version: 0.3.10
 Depends: R (>= 4.1.0)
 Imports: crayon (>= 1.3.2), tools, methods, utils, stats
 Suggests: knitr, rmarkdown
@@ -773,6 +819,15 @@ Suggests: testthat, lintr
 License: MPL-2.0 | file LICENSE
 Archs: x64
 
+Package: furrr
+Version: 0.4.0
+Depends: future (>= 1.70.0), R (>= 4.1.0)
+Imports: globals (>= 0.19.1), purrr (>= 1.2.1), rlang (>= 1.1.7), vctrs
+        (>= 0.7.0)
+Suggests: carrier, covr, dplyr (>= 1.1.4), knitr, parallelly (>=
+        1.46.1), testthat (>= 3.3.2), tidyselect
+License: MIT + file LICENSE
+
 Package: futile.logger
 Version: 1.4.9
 Depends: R (>= 3.0.0)
@@ -793,11 +848,11 @@ Suggests: datasets, tools, listenv, R.rsp, markdown
 License: GPL (>= 2)
 
 Package: future
-Version: 1.80.0
+Version: 1.82.0
 Depends: R (>= 3.2.0)
-Imports: digest, globals (>= 0.18.0), listenv (>= 0.8.0), parallel,
-        parallelly (>= 1.44.0), tools, utils
-Suggests: methods, RhpcBLASctl, R.rsp, markdown
+Imports: globals (>= 0.18.0), listenv (>= 0.8.0), parallel, parallelly
+        (>= 1.44.0), tools, utils
+Suggests: digest, methods, RhpcBLASctl, R.rsp, markdown
 License: Apache License (>= 2)
 
 Package: GA
@@ -811,14 +866,24 @@ License: GPL (>= 2)
 Archs: x64
 
 Package: gargle
-Version: 1.6.1
-Depends: R (>= 4.1)
+Version: 1.7.0
+Depends: R (>= 4.2)
 Imports: cli (>= 3.0.1), fs (>= 1.3.1), glue (>= 1.3.0), httr (>=
-        1.4.5), jsonlite, lifecycle (>= 0.2.0), openssl, rappdirs,
-        rlang (>= 1.1.0), stats, utils, withr
+        1.4.5), jsonlite, lifecycle, openssl, R6, rappdirs, rlang (>=
+        1.1.0), stats, utils, withr
 Suggests: aws.ec2metadata, aws.signature, covr, httpuv, knitr,
-        rmarkdown, sodium, spelling, testthat (>= 3.1.7)
+        rmarkdown, spelling, testthat (>= 3.1.7)
 License: MIT + file LICENSE
+
+Package: GauPro
+Version: 0.2.17
+Depends: mixopt (> 0.1.0), numDeriv, rmarkdown, tidyr
+Imports: ggplot2, Rcpp, R6, lbfgs
+LinkingTo: Rcpp, RcppArmadillo
+Suggests: ContourFunctions, dplyr, ggrepel, gridExtra, knitr, lhs,
+        MASS, microbenchmark, rlang, splitfngr, testthat, testthatmulti
+License: GPL-3
+Archs: x64
 
 Package: gclus
 Version: 1.3.3
@@ -868,7 +933,7 @@ License: BSD 2-clause License + file LICENSE
 Archs: x64
 
 Package: ggplot2
-Version: 4.0.3
+Version: 4.0.4
 Depends: R (>= 4.1)
 Imports: cli, grDevices, grid, gtable (>= 0.3.6), isoband, lifecycle (>
         1.0.1), rlang (>= 1.1.0), S7, scales (>= 1.4.0), stats, vctrs
@@ -917,23 +982,22 @@ License: MIT + file LICENSE
 Archs: x64
 
 Package: googledrive
-Version: 2.1.2
-Depends: R (>= 4.1)
-Imports: cli (>= 3.0.0), gargle (>= 1.6.0), glue (>= 1.4.2), httr,
+Version: 2.2.0
+Depends: R (>= 4.2)
+Imports: cli (>= 3.0.0), gargle (>= 1.7.0), glue (>= 1.4.2), httr,
         jsonlite, lifecycle, magrittr, pillar (>= 1.9.0), purrr (>=
-        1.0.1), rlang (>= 1.0.2), tibble (>= 2.0.0), utils, uuid, vctrs
+        1.0.1), rlang (>= 1.2.0), tibble (>= 2.0.0), utils, uuid, vctrs
         (>= 0.3.0), withr
-Suggests: curl, dplyr (>= 1.0.0), knitr, rmarkdown, spelling, testthat
-        (>= 3.1.5)
+Suggests: curl, dplyr (>= 1.0.0), spelling, testthat (>= 3.1.5)
 License: MIT + file LICENSE
 
 Package: googlesheets4
-Version: 1.1.2
-Depends: R (>= 3.6)
-Imports: cellranger, cli (>= 3.0.0), curl, gargle (>= 1.6.0), glue (>=
-        1.3.0), googledrive (>= 2.1.0), httr, ids, lifecycle, magrittr,
-        methods, purrr, rematch2, rlang (>= 1.0.2), tibble (>= 2.1.1),
-        utils, vctrs (>= 0.2.3), withr
+Version: 1.1.3
+Depends: R (>= 4.2)
+Imports: cellranger, cli (>= 3.0.0), curl, gargle (>= 1.7.0), glue (>=
+        1.3.0), googledrive (>= 2.1.0), httr, ids, magrittr, methods,
+        purrr, rematch2, rlang (>= 1.0.2), tibble (>= 2.1.1), utils,
+        vctrs (>= 0.2.3), withr
 Suggests: readr, rmarkdown, spelling, testthat (>= 3.1.7)
 License: MIT + file LICENSE
 
@@ -1028,7 +1092,7 @@ Suggests: knitr, markdown, testit
 License: GPL
 
 Package: Hmisc
-Version: 5.3-0
+Version: 5.3-1
 Depends: R (>= 4.2.0)
 Imports: methods, ggplot2, cluster, rpart, nnet, foreign, gtable, grid,
         gridExtra, data.table, htmlTable (>= 1.11.0), viridisLite,
@@ -1296,15 +1360,15 @@ License: GPL (>= 2)
 Archs: x64
 
 Package: lava
-Version: 1.10
+Version: 1.11
 Depends: R (>= 3.5.0)
 Imports: cli, future.apply, graphics, grDevices, methods, numDeriv,
         progressr, stats, survival, SQUAREM, utils
 Suggests: KernSmooth, Rgraphviz, data.table, ellipse, fields, future,
         geepack, graph, knitr, rmarkdown, igraph (>= 0.6), lavaSearch2,
         lme4 (>= 1.1.35.1), MASS, Matrix (>= 1.6.3), mets (>= 1.1),
-        nlme, optimx, polycor, quantreg, quarto, rgl, svglite, targeted
-        (>= 0.4), testthat (>= 3.0.0), vdiffr, visNetwork
+        mmrm, nlme, optimx, polycor, quantreg, quarto, rgl, svglite,
+        targeted (>= 0.4), testthat (>= 3.0.0), vdiffr, visNetwork
 License: Apache License (== 2.0)
 
 Package: lazyeval
@@ -1313,6 +1377,13 @@ Depends: R (>= 3.1.0)
 Imports: rlang
 Suggests: knitr, rmarkdown (>= 0.2.65), testthat, covr
 License: GPL-3
+Archs: x64
+
+Package: lbfgs
+Version: 1.2.1.2
+Imports: Rcpp (>= 0.11.2), methods
+LinkingTo: Rcpp
+License: GPL (>= 2)
 Archs: x64
 
 Package: lifecycle
@@ -1338,6 +1409,15 @@ Version: 1.1.0
 Depends: R (>= 3.1.2)
 Suggests: R.utils, R.rsp, markdown
 License: Apache License (>= 2)
+
+Package: lobstr
+Version: 1.2.2
+Depends: R (>= 3.6.0)
+Imports: crayon, methods, prettyunits, rlang (>= 1.0.0)
+LinkingTo: cpp11 (>= 0.4.2)
+Suggests: covr, pillar, pkgdown, testthat (>= 3.0.0)
+License: MIT + file LICENSE
+Archs: x64
 
 Package: lubridate
 Version: 1.9.5
@@ -1463,7 +1543,7 @@ Suggests: markdown
 License: GPL-3
 
 Package: mgcv
-Version: 1.9-4
+Version: 1.9-5
 Priority: recommended
 Depends: R (>= 4.4.0), nlme (>= 3.1-64)
 Imports: methods, stats, graphics, Matrix, splines, utils
@@ -1489,6 +1569,12 @@ Imports: randomForest, ranger, foreach, iterators, itertools, doRNG,
 Suggests: doParallel, knitr, rmarkdown
 License: GPL (>= 2)
 
+Package: mixopt
+Version: 0.1.3
+Depends: dplyr, ggplot2, splitfngr
+Suggests: ContourFunctions, gridExtra, lhs, testthat (>= 3.0.0)
+License: LGPL (>= 3)
+
 Package: MLmetrics
 Version: 1.1.3
 Depends: R (>= 2.10)
@@ -1496,14 +1582,11 @@ Imports: stats, utils, ROCR
 Suggests: e1071
 License: GPL-2
 
-Package: ModelMetrics
-Version: 1.2.2.2
-Depends: R (>= 3.2.2)
-Imports: Rcpp, data.table
-LinkingTo: Rcpp
-Suggests: testthat
-License: GPL (>= 2)
-Archs: x64
+Package: modelenv
+Version: 0.2.0
+Imports: cli, glue, rlang (>= 1.1.0), tibble, vctrs
+Suggests: covr, testthat (>= 3.0.0)
+License: MIT + file LICENSE
 
 Package: modelr
 Version: 0.1.11
@@ -1617,7 +1700,7 @@ License: GPL (>= 3)
 Archs: x64
 
 Package: nlme
-Version: 3.1-171
+Version: 3.1-172
 Priority: recommended
 Depends: R (>= 3.6.0)
 Imports: graphics, stats, utils, lattice
@@ -1650,7 +1733,7 @@ Depends: R (>= 2.11.1)
 License: GPL-2
 
 Package: openssl
-Version: 2.4.2
+Version: 2.6.0
 Imports: askpass
 Suggests: curl, testthat (>= 2.1.0), digest, knitr, rmarkdown,
         jsonlite, jose, sodium
@@ -1658,18 +1741,34 @@ License: MIT + file LICENSE
 Archs: x64
 
 Package: otel
-Version: 0.2.0
+Version: 0.3.0
 Depends: R (>= 3.6.0)
-Suggests: callr, cli, glue, jsonlite, otelsdk, processx, shiny,
-        spelling, testthat (>= 3.0.0), utils, withr
+Suggests: callr, cli, glue, jsonlite, otelsdk (>= 0.2.4), processx,
+        shiny, spelling, testthat (>= 3.0.0), utils, withr
 License: MIT + file LICENSE
 
 Package: parallelly
-Version: 1.48.0
+Version: 1.50.0
+Depends: R (>= 3.3.0)
 Imports: parallel, tools, utils
 Suggests: commonmark, base64enc
 License: LGPL (>= 2.1)
 Archs: x64
+
+Package: parsnip
+Version: 1.6.1
+Depends: R (>= 4.1)
+Imports: cli, dplyr (>= 1.1.0), generics (>= 0.1.2), ggplot2, globals,
+        glue, hardhat (>= 1.4.1), lifecycle, magrittr, pillar,
+        prettyunits, purrr (>= 1.0.0), rlang (>= 1.1.0), sparsevctrs
+        (>= 0.2.0), stats, tibble (>= 2.1.1), tidyr (>= 1.3.0), utils,
+        vctrs (>= 0.6.0)
+Suggests: bench, C50, covr, dials (>= 1.4.3), earth, ggrepel, keras,
+        keras3, kernlab, kknn, knitr, LiblineaR, MASS, Matrix, methods,
+        mgcv, modeldata, nlme, prodlim, ranger (>= 0.12.0), remotes,
+        rmarkdown, rpart, sparklyr (>= 1.0.0), survival, tensorflow,
+        testthat (>= 3.0.0), withr, xgboost (>= 1.5.0.1)
+License: MIT + file LICENSE
 
 Package: patRoon
 Version: 3.1.0
@@ -1792,23 +1891,25 @@ Depends: R(>= 2.10)
 Suggests: codetools, covr, testthat
 License: MIT + file LICENSE
 
-Package: pROC
-Version: 1.19.1
-Depends: R (>= 2.14)
-Imports: methods, Rcpp (>= 0.11.1)
-LinkingTo: Rcpp
-Suggests: MASS, logcondens, testthat, vdiffr, ggplot2, rlang, knitr,
-        rmarkdown
-License: GPL (>= 3)
-Archs: x64
+Package: probably
+Version: 1.2.0
+Depends: R (>= 4.1)
+Imports: butcher, cli, dplyr (>= 1.1.0), furrr, generics (>= 0.1.3),
+        ggplot2 (>= 3.5.2), hardhat, pillar, purrr, rlang (>= 1.1.0),
+        tidyr (>= 1.3.0), tidyselect (>= 1.1.2), tune (>= 1.1.2), vctrs
+        (>= 0.4.1), withr, workflows (>= 1.1.4), yardstick (>= 1.3.0)
+Suggests: betacal, covr, knitr, MASS, mgcv, modeldata (>= 1.1.0), nnet,
+        parsnip (>= 1.2.0), quantregForest, randomForest, recipes,
+        rmarkdown, rsample, testthat (>= 3.0.0)
+License: MIT + file LICENSE
 
 Package: processx
-Version: 3.9.0
+Version: 3.10.0
 Depends: R (>= 3.4.0)
 Imports: ps (>= 1.9.3), R6, utils
 Suggests: callr (>= 3.7.3), cli (>= 3.3.0), codetools, covr, curl,
-        debugme, parallel, rlang (>= 1.0.2), testthat (>= 3.0.0),
-        webfakes, withr
+        debugme, parallel, pkgload, rlang (>= 1.0.2), testthat (>=
+        3.0.0), webfakes, withr
 License: MIT + file LICENSE
 Archs: x64
 
@@ -1894,8 +1995,8 @@ License: MIT + file LICENSE
 Archs: x64
 
 Package: qap
-Version: 0.1-3
-Suggests: testthat
+Version: 0.2-0
+Suggests: knitr, rmarkdown, testthat
 License: GPL-3
 Archs: x64
 
@@ -1920,6 +2021,18 @@ Depends: R (>= 3.0.0),
 Imports: calibrate
 Suggests: knitr, rmarkdown
 License: GPL-3
+
+Package: quarto
+Version: 1.5.1
+Depends: R (>= 4.1.0)
+Imports: cli, fs, htmltools, jsonlite, later, lifecycle, processx,
+        rlang, rmarkdown, rstudioapi, tools, utils, xfun, yaml (>=
+        2.3.10)
+Suggests: bslib, callr, curl, dplyr, flextable, ggiraph, ggplot2, gt,
+        heatmaply, kableExtra, knitr, palmerpenguins, patchwork,
+        pkgload, plotly, rsconnect (>= 0.8.26), testthat (>= 3.1.7),
+        thematic, tidyverse, tinytable, whoami, withr
+License: MIT + file LICENSE
 
 Package: questionr
 Version: 0.8.2
@@ -2212,6 +2325,13 @@ Suggests: callr, knitr, glue, cli, rmarkdown, pillar, testthat
 License: Apache License 2.0
 Archs: x64
 
+Package: rex
+Version: 1.2.2
+Imports: withr
+Suggests: covr, dplyr, ggplot2, Hmisc, knitr, magrittr, rmarkdown,
+        roxygen2, rvest, stringr, testthat
+License: MIT + file LICENSE
+
 Package: Rgraphviz
 Version: 2.54.0
 Depends: R (>= 2.6.0), methods, utils, graph, grid
@@ -2319,6 +2439,17 @@ Suggests: covr, knitr, lifecycle, rlang, rmarkdown, testthat (>=
         3.2.0), withr
 License: MIT + file LICENSE
 
+Package: rsample
+Version: 1.3.2
+Depends: R (>= 4.1)
+Imports: cli, dplyr (>= 1.1.1), furrr, generics, glue, lifecycle,
+        methods, pillar, purrr (>= 1.0.0), rlang (>= 1.1.0), slider (>=
+        0.1.5), tibble, tidyr, tidyselect, vctrs (>= 0.5.0)
+Suggests: broom, covr, ggplot2, knitr, modeldata, recipes (>= 0.1.4),
+        rmarkdown, stats, testthat (>= 3.0.0), utils, whisker, withr,
+        xml2
+License: MIT + file LICENSE
+
 Package: RSirius
 Version: 6.5.4
 Depends: R (>= 3.3)
@@ -2396,19 +2527,19 @@ License: Artistic-2.0
 Archs: x64
 
 Package: S7
-Version: 0.2.2
-Depends: R (>= 3.5.0)
-Imports: utils
-Suggests: bench, callr, covr, knitr, methods, rmarkdown, testthat (>=
-        3.2.0), tibble
+Version: 1.0.0
+Depends: R (>= 4.2.0)
+Imports: methods, utils
+Suggests: bench, callr, covr, knitr, lifecycle, rmarkdown, testthat (>=
+        3.3.0), tibble, withr
 License: MIT + file LICENSE
 Archs: x64
 
 Package: sass
-Version: 0.4.10
-Imports: fs (>= 1.2.4), rlang (>= 0.4.10), htmltools (>= 0.5.1), R6,
-        rappdirs
-Suggests: testthat, knitr, rmarkdown, withr, shiny, curl
+Version: 0.5.0
+Imports: fs (>= 1.2.4), htmltools (>= 0.5.1), R6, rappdirs, rlang (>=
+        0.4.10)
+Suggests: curl, knitr, rmarkdown, shiny, testthat, withr
 License: MIT + file LICENSE
 Archs: x64
 
@@ -2450,6 +2581,13 @@ Suggests: cba, corrgram, corrplot, corrr, dbscan (>= 1.2.7), DendSer,
 License: GPL-3
 Archs: x64
 
+Package: sfd
+Version: 0.1.0
+Depends: R (>= 2.10), tibble
+Imports: cli, rlang
+Suggests: ggplot2, spelling, testthat (>= 3.0.0)
+License: MIT + file LICENSE
+
 Package: shape
 Version: 1.4.6.1
 Depends: R (>= 2.01)
@@ -2457,18 +2595,19 @@ Imports: stats, graphics, grDevices
 License: GPL (>= 3)
 
 Package: shiny
-Version: 1.14.0
+Version: 1.15.0
 Depends: methods, R (>= 3.1.2)
 Imports: bslib (>= 0.6.0), cachem (>= 1.1.0), cli, commonmark (>=
         2.0.0), fastmap (>= 1.1.1), fontawesome (>= 0.4.0), glue (>=
         1.3.2), grDevices, htmltools (>= 0.5.4), httpuv (>= 1.5.2),
         jsonlite (>= 0.9.16), later (>= 1.0.0), lifecycle (>= 0.2.0),
         mime (>= 0.3), otel, promises (>= 1.5.0), R6 (>= 2.0), rlang
-        (>= 0.4.10), sourcetools, tools, utils, withr, xtable
+        (>= 0.4.10), sourcetools, tools, utils, watcher (>= 0.2.0),
+        withr, xtable
 Suggests: Cairo (>= 1.5-5), coro (>= 1.1.0), datasets, DT, dygraphs,
         future, ggplot2, knitr (>= 1.6), magrittr, markdown, mirai,
         otelsdk (>= 0.2.0), ragg, reactlog (>= 1.0.0), rmarkdown, sass,
-        shinytest2, showtext, testthat (>= 3.2.1), watcher, yaml
+        shinytest2, showtext, testthat (>= 3.2.1), yaml
 License: MIT + file LICENSE
 
 Package: shinyjs
@@ -2494,6 +2633,16 @@ Depends: R (>= 3.4.0)
 Imports: stats
 Enhances: Matrix, SparseM, spam
 License: GPL-2
+Archs: x64
+
+Package: slider
+Version: 0.3.3
+Depends: R (>= 4.0.0)
+Imports: cli (>= 3.6.1), rlang (>= 1.1.1), vctrs (>= 0.6.3), warp
+LinkingTo: vctrs (>= 0.6.3)
+Suggests: covr, dplyr (>= 1.0.0), knitr, lubridate, rmarkdown, testthat
+        (>= 3.0.0)
+License: MIT + file LICENSE
 Archs: x64
 
 Package: snow
@@ -2523,7 +2672,7 @@ License: Artistic-2.0
 Archs: x64
 
 Package: sparsevctrs
-Version: 0.3.6
+Version: 0.4.0
 Depends: R (>= 4.1)
 Imports: cli (>= 3.4.0), rlang (>= 1.1.0), vctrs
 Suggests: knitr, Matrix, methods, rmarkdown, testthat (>= 3.0.0),
@@ -2547,6 +2696,11 @@ Version: 0.0.4
 Depends: R (>= 3.2.0), digest
 Suggests: testthat
 License: BSD_3_clause + file LICENSE
+
+Package: splitfngr
+Version: 0.1.2
+Imports: lbfgs
+License: GPL-3
 
 Package: SQUAREM
 Version: 2026.1
@@ -2630,14 +2784,23 @@ License: MIT + file LICENSE
 Archs: x64
 
 Package: systemfonts
-Version: 1.3.2
+Version: 1.3.4
 Depends: R (>= 3.2.0)
 Imports: base64enc, grid, jsonlite, lifecycle, tools, utils
 LinkingTo: cpp11 (>= 0.2.1)
 Suggests: covr, farver, ggplot2, graphics, knitr, ragg, rmarkdown,
-        svglite, testthat (>= 2.1.0)
+        svglite, testthat (>= 3.2.0)
 License: MIT + file LICENSE
 Archs: x64
+
+Package: tailor
+Version: 0.1.0
+Depends: R (>= 4.1)
+Imports: cli, dplyr, generics, hardhat, purrr, rlang (>= 1.1.0),
+        tibble, tidyselect, vctrs
+Suggests: betacal, dials (>= 1.4.1), mgcv, modeldata, probably (>=
+        1.1.0), testthat (>= 3.0.0)
+License: MIT + file LICENSE
 
 Package: testthat
 Version: 3.3.2
@@ -2655,11 +2818,11 @@ License: MIT + file LICENSE
 Archs: x64
 
 Package: textshaping
-Version: 1.0.5
+Version: 1.1.0
 Depends: R (>= 3.2.0)
-Imports: lifecycle, stats, stringi, systemfonts (>= 1.3.0), utils
-LinkingTo: cpp11 (>= 0.2.1), systemfonts (>= 1.0.0)
-Suggests: covr, grDevices, grid, knitr, rmarkdown, testthat (>= 3.0.0)
+Imports: lifecycle, stats, stringi, systemfonts (>= 1.3.3), utils
+LinkingTo: cpp11 (>= 0.2.1), systemfonts (>= 1.3.3)
+Suggests: covr, grDevices, grid, knitr, rmarkdown, testthat (>= 3.3.0)
 License: MIT + file LICENSE
 Archs: x64
 
@@ -2737,12 +2900,28 @@ Suggests: testit, rstudioapi
 License: MIT + file LICENSE
 
 Package: TSP
-Version: 1.2.7
+Version: 1.3.0
 Depends: R (>= 3.5.0)
 Imports: graphics, foreach, utils, stats, grDevices
-Suggests: maps, doParallel, testthat
+Suggests: maps, doParallel, testthat (>= 3.0.0)
 License: GPL-3
 Archs: x64
+
+Package: tune
+Version: 2.1.0
+Depends: R (>= 4.1)
+Imports: cli (>= 3.3.0), dials (>= 1.4.3), dplyr (>= 1.1.0), GauPro (>=
+        0.2.15), generics (>= 0.1.2), ggplot2, glue (>= 1.6.2), hardhat
+        (>= 1.4.2), lifecycle, parallel, parsnip (>= 1.5.0), purrr (>=
+        1.0.0), recipes (>= 1.3.2), rlang (>= 1.1.4), rsample (>=
+        1.3.2), tailor (>= 0.1.0), tibble (>= 3.1.0), tidyr (>= 1.2.0),
+        tidyselect (>= 1.1.2), vctrs (>= 0.6.1), withr, workflows (>=
+        1.3.0), yardstick (>= 1.4.0)
+Suggests: C50, censored (>= 0.3.0), covr, future (>= 1.33.0),
+        future.apply, kernlab, kknn, knitr, mgcv, mirai (>= 2.4.0),
+        modeldata, probably, scales, spelling, splines2, survival,
+        testthat (>= 3.0.0), xgboost, xml2
+License: MIT + file LICENSE
 
 Package: tzdb
 Version: 0.5.0
@@ -2847,6 +3026,21 @@ Imports: cli, diffobj (>= 0.3.4), glue, methods, rlang (>= 1.1.0)
 Suggests: bit64, R6, S7, testthat (>= 3.0.0), withr, xml2
 License: MIT + file LICENSE
 
+Package: warp
+Version: 0.2.3
+Depends: R (>= 4.0.0)
+Suggests: covr, knitr, rmarkdown, testthat (>= 3.0.0)
+License: MIT + file LICENSE
+Archs: x64
+
+Package: watcher
+Version: 0.2.2
+Depends: R (>= 3.5)
+Imports: later, R6, rlang
+Suggests: testthat (>= 3.0.0)
+License: MIT + file LICENSE
+Archs: x64
+
 Package: webshot
 Version: 0.5.5
 Depends: R (>= 3.0)
@@ -2860,6 +3054,19 @@ Depends: R (>= 3.6.0)
 Imports: graphics, grDevices
 Suggests: callr, DBI, knitr, methods, rlang, rmarkdown (>= 2.12),
         RSQLite, testthat (>= 3.0.0)
+License: MIT + file LICENSE
+
+Package: workflows
+Version: 1.3.0
+Depends: R (>= 4.1)
+Imports: cli (>= 3.3.0), generics (>= 0.1.2), glue (>= 1.6.2), hardhat
+        (>= 1.4.2), lifecycle (>= 1.0.3), modelenv (>= 0.1.0), parsnip
+        (>= 1.2.1.9000), recipes (>= 1.0.10.9000), rlang (>= 1.1.0),
+        sparsevctrs (>= 0.1.0.9003), tidyselect (>= 1.2.0), vctrs (>=
+        0.4.1), withr
+Suggests: butcher (>= 0.2.0), covr, dials (>= 1.0.0), glmnet, knitr,
+        magrittr, Matrix, methods, modeldata (>= 1.0.0), probably,
+        rmarkdown, tailor (>= 0.1.0), testthat (>= 3.0.0)
 License: MIT + file LICENSE
 
 Package: xcms
@@ -2938,4 +3145,15 @@ Package: yaml
 Version: 2.3.12
 Suggests: knitr, rmarkdown, testthat (>= 3.0.0)
 License: BSD_3_clause + file LICENSE
+Archs: x64
+
+Package: yardstick
+Version: 1.5.0
+Depends: R (>= 4.1)
+Imports: cli, dplyr (>= 1.1.0), generics (>= 0.1.2), hardhat (>=
+        1.4.3), lifecycle (>= 1.0.3), rlang (>= 1.1.4), tibble,
+        tidyselect (>= 1.2.0), utils, vctrs (>= 0.5.0), withr
+Suggests: covr, ggplot2, knitr, probably (>= 1.0.0), quarto, rmarkdown,
+        survival (>= 3.5-0), testthat (>= 3.0.0), tidyr
+License: MIT + file LICENSE
 Archs: x64

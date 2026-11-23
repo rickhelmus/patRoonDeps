@@ -13,7 +13,7 @@ BiocBaseUtils	1.12.0
 BiocGenerics	0.56.0	
 BiocManager	1.30.27	
 BiocParallel	1.44.0	
-BiocStyle	2.41.0	04201e5d965ead53efab4531d05e9a7bcdc11b26
+BiocStyle	2.41.0	710ab4fc4adb77477f239afa1e34587391990777
 bit	4.6.0	
 bit64	4.8.6	
 bitops	1.1-0	
@@ -23,12 +23,13 @@ brio	1.1.5
 broom	1.0.13	
 bsicons	0.1.2	
 bslib	0.12.0	
+butcher	0.4.0	
 ca	0.72	
 cachem	1.1.0	
 calibrate	1.7.7	
 callr	3.8.0	
 CAMERA	1.66.0	
-caret	7.0-1	
+caret	7.1-0	
 caTools	1.18.4	
 cellranger	1.1.0	
 checkmate	2.3.4	
@@ -50,6 +51,7 @@ commonmark	2.0.0
 conflicted	1.2.0	
 constructive	1.4.0	
 coop	0.6-3	
+covr	4.0.0	
 cpp11	0.5.5	
 crayon	1.5.3	
 crosstalk	1.2.2	
@@ -57,12 +59,14 @@ curl	8.1.0
 data.table	1.18.6.1	
 DBI	1.3.0	
 dbplyr	2.6.0	
-dbscan	1.2.7	
+dbscan	1.3.0	
 DelayedArray	0.36.1	
 dendextend	1.19.1	
 desc	1.4.3	
 diagram	1.6.5	
-diffobj	0.3.9	
+dials	1.4.5	
+DiceDesign	1.10	
+diffobj	0.3.10	
 digest	0.6.39	
 doParallel	1.0.17	
 doRNG	1.8.6.3	
@@ -92,24 +96,26 @@ Formula	1.2-6
 fs	2.1.0	
 fst	0.9.8	
 fstcore	0.10.0	
+furrr	0.4.0	
 futile.logger	1.4.9	
 futile.options	1.0.1	
-future	1.80.0	
+future	1.82.0	
 future.apply	1.21.0	
 GA	3.2.5	
-gargle	1.6.1	
+gargle	1.7.0	
+GauPro	0.2.17	
 gclus	1.3.3	
 generics	0.1.4	
 GenomeInfoDbData	1.2.15	b5339e03cc0c9c188e773a7ec2b80a146601595a
 GenomicRanges	1.62.1	
 getPass	0.2-4	
-ggplot2	4.0.3	
+ggplot2	4.0.4	
 ggrepel	0.9.8	
 GlobalOptions	0.1.4	
 globals	0.20.0	
 glue	1.8.1	
-googledrive	2.1.2	
-googlesheets4	1.1.2	
+googledrive	2.2.0	
+googlesheets4	1.1.3	
 gower	1.0.2	
 gplots	3.3.0	
 graph	1.88.1	
@@ -121,7 +127,7 @@ haven	2.5.5
 heatmaply	1.6.0	
 here	1.0.2	
 highr	0.12	
-Hmisc	5.3-0	
+Hmisc	5.3-1	
 hms	1.1.4	
 htmlTable	2.5.0	
 htmltools	0.5.9	
@@ -152,11 +158,13 @@ labelled	2.16.1
 lambda.r	1.2.6	
 later	1.4.8	
 lattice	0.23-1	
-lava	1.10	
+lava	1.11	
 lazyeval	0.2.3	
+lbfgs	1.2.1.2	
 lifecycle	1.0.5	
 limma	3.66.0	
 listenv	1.1.0	
+lobstr	1.2.2	
 lubridate	1.9.5	
 lzstring	0.2.0	
 magick	2.9.1	
@@ -172,12 +180,13 @@ MBA	0.1-3
 memoise	2.0.1	
 MetaboCoreUtils	1.18.1	
 MetaClean	1.0.1	d0ce1bc0b2fe4d17e7e047c8c07c75b81c4e5833
-mgcv	1.9-4	
+mgcv	1.9-5	
 mime	0.13	
 miniUI	0.1.2	
 missForest	1.6.1	
+mixopt	0.1.3	
 MLmetrics	1.1.3	
-ModelMetrics	1.2.2.2	
+modelenv	0.2.0	
 modelr	0.1.11	
 MS2Quant	1.1.0	d01f631a9c434a1eb2548ac53e38374f905355b8
 MS2Tox	0.4.2	8ada47a7f2e3d15285185242e70547fe6766b2bf
@@ -190,15 +199,16 @@ MultiDataSet	1.38.0
 mzID	1.48.0	
 mzR	2.44.0	
 ncdf4	1.24	
-nlme	3.1-171	
+nlme	3.1-172	
 nnet	7.3-21	
 nontarget	2.21	ce59a111029cbf23e28090071208928b6f31eb62
 nontargetData	1.1	75b2a92cd549f72cc71dfe7b86bd42947d62f2c4
 numDeriv	2016.8-1.1	
-openssl	2.4.2	
-otel	0.2.0	
-parallelly	1.48.0	
-patRoon	3.1.0	88ec73d3608dbab76eab1480bde91b82b39979db
+openssl	2.6.0	
+otel	0.3.0	
+parallelly	1.50.0	
+parsnip	1.6.1	
+patRoon	3.1.0	4a93bbd4dd7460caf79326baf2a93ee1bb2ba489
 pcaMethods	2.2.0	
 pillar	1.11.1	
 pkgbuild	1.4.8	
@@ -211,8 +221,8 @@ png	0.1-9
 praise	1.0.0	
 preprocessCore	1.72.0	
 prettyunits	1.2.0	
-pROC	1.19.1	
-processx	3.9.0	
+probably	1.2.0	
+processx	3.10.0	
 prodlim	2026.03.11	
 progress	1.2.3	
 progressr	1.1.0	
@@ -222,9 +232,10 @@ proxy	0.4-29
 ps	1.9.3	
 PSMatch	1.14.0	
 purrr	1.2.2	
-qap	0.1-3	
+qap	0.2-0	
 QFeatures	1.20.0	
 qqman	0.1.9	
+quarto	1.5.1	
 questionr	0.8.2	
 R.cache	0.17.0	
 R.methodsS3	1.8.2	
@@ -262,6 +273,7 @@ rematch2	2.1.2
 reprex	2.1.1	
 reshape2	1.4.5	
 reticulate	1.47.0	
+rex	1.2.2	
 Rgraphviz	2.54.0	
 rhandsontable	0.3.8	
 Rhdf5lib	1.32.0	
@@ -276,6 +288,7 @@ ROCR	1.0-12
 ropls	1.42.0	
 rpart	4.1.27	
 rprojroot	2.1.1	
+rsample	1.3.2	
 RSirius	6.5.4	496dd29092d9c418b441c55a3bb7434f0099d2f9
 rsm	2.10.6	
 RSQLite	3.53.3	
@@ -285,23 +298,26 @@ RUnit	0.4.33.1
 rvest	1.0.5	
 S4Arrays	1.10.1	
 S4Vectors	0.48.1	
-S7	0.2.2	
-sass	0.4.10	
+S7	1.0.0	
+sass	0.5.0	
 scales	1.4.0	
 selectr	0.8-0	
 Seqinfo	1.0.0	
 seriation	1.6.0	
+sfd	0.1.0	
 shape	1.4.6.1	
-shiny	1.14.0	
+shiny	1.15.0	
 shinyjs	2.1.1	
 signal	1.8-1	
 slam	0.1-56	
+slider	0.3.3	
 snow	0.4-4	
 sourcetools	0.1.7-2	
 SparseArray	1.10.10	
-sparsevctrs	0.3.6	
+sparsevctrs	0.4.0	
 Spectra	1.20.1	
 splashR	0.0.4	6b7cbb52c6ce1e2fab2ab64767bc1e34778d0ad5
+splitfngr	0.1.2	
 SQUAREM	2026.1	
 statmod	1.5.2	
 stringi	1.8.9	
@@ -311,9 +327,10 @@ SummarizedExperiment	1.40.0
 survival	3.8-12	
 svglite	2.2.2	
 sys	3.4.3	
-systemfonts	1.3.2	
+systemfonts	1.3.4	
+tailor	0.1.0	
 testthat	3.3.2	
-textshaping	1.0.5	
+textshaping	1.1.0	
 tibble	3.3.1	
 tidyr	1.3.2	
 tidyselect	1.2.1	
@@ -321,7 +338,8 @@ tidyverse	2.0.0
 timechange	0.4.0	
 timeDate	4052.112	
 tinytex	0.61	
-TSP	1.2.7	
+TSP	1.3.0	
+tune	2.1.0	
 tzdb	0.5.0	
 UpSetR	1.4.1	
 utf8	1.2.6	
@@ -334,8 +352,11 @@ visNetwork	2.1.4
 vroom	1.7.1	
 vsn	3.78.1	
 waldo	0.6.2	
+warp	0.2.3	
+watcher	0.2.2	
 webshot	0.5.5	
 withr	3.0.3	
+workflows	1.3.0	
 xcms	4.8.0	
 xfun	0.62	
 xgboost	3.2.1.1	
@@ -344,3 +365,4 @@ xml2	1.6.0
 xtable	1.8-8	
 XVector	0.50.0	
 yaml	2.3.12	
+yardstick	1.5.0	
