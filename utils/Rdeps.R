@@ -26,14 +26,15 @@ getRDependencies <- function(patRoonGitRef, os, onlyPDeps = FALSE, withInternal 
         ),
         enviPick = list(type = "gh", user = "blosloos"),
         # for generateComponentsNontarget() and generateComponentsNet()
-        nontarget = list(
-            type = "gh",
-            user = "blosloos",
-            commit = "ce59a11",
-            deps = list(
-                nontargetData = list(type = "gh", user = "blosloos")
-            )
-        ),
+        # UNDONE: re-enable when nontarget comes back
+        #nontarget = list(
+        #    type = "gh",
+        #    user = "blosloos",
+        #    commit = "ce59a11",
+        #    deps = list(
+        #        nontargetData = list(type = "gh", user = "blosloos")
+        #    )
+        #),
         KPIC = list(
             type = "gh",
             user = "rickhelmus",
