@@ -192,7 +192,7 @@ numDeriv	2016.8-1.1
 openssl	3.0.0	
 otel	0.3.0	
 parallelly	1.50.0	
-patRoon	3.1.0	12e10ae9c96e765d2132f69798af07606b5433cb
+patRoon	3.1.0	ae6e98a592fae7e7f0466a8736acc08dce891a5f
 pcaMethods	2.2.0	
 pillar	1.11.1	
 pkgconfig	2.0.3	
