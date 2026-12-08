@@ -34,7 +34,7 @@ for (dir in c(file.path(RExtrDir, "user", "library"),
      dir.create(dir, recursive = TRUE)
 
 JDKZip <-  tempfile(fileext = ".zip")
-stopifnot(download.file("https://api.adoptium.net/v3/binary/latest/17/ga/windows/x64/jdk/hotspot/normal/eclipse",
+stopifnot(download.file("https://api.adoptium.net/v3/binary/latest/25/ga/windows/x64/jdk/hotspot/normal/eclipse",
                         JDKZip, mode = "wb") == 0)
 unzip(JDKZip, exdir = RExtrDir)
 # remove version from JDK directory name
