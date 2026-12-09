@@ -189,13 +189,13 @@ MultiDataSet	1.40.0
 mzID	1.50.0	
 mzR	2.46.0	
 ncdf4	1.24	
-nlme	3.1-172	
+nlme	3.1-173	
 nnet	7.3-21	
 numDeriv	2016.8-1.1	
 openssl	3.0.0	
 otel	0.3.0	
 parallelly	1.50.0	
-patRoon	3.1.0	ae6e98a592fae7e7f0466a8736acc08dce891a5f
+patRoon	3.2.0	1df7be029cf857739f57517425ee50adc4f3f46e
 pcaMethods	2.4.0	
 pillar	1.11.1	
 pkgconfig	2.0.3	
@@ -289,7 +289,7 @@ shape	1.4.6.1
 shiny	1.15.0	
 shinyjs	2.1.1	
 signal	1.8-1	
-slam	0.1-56	
+slam	0.1-57	
 snow	0.4-4	
 sourcetools	0.1.7-2	
 SparseArray	1.12.3	

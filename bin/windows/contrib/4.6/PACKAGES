@@ -426,7 +426,7 @@ LinkingTo: Rcpp, BH, RcppArmadillo
 Suggests: BiocParallel, knitr, rmarkdown, testthat, CAMERA
 License: GPL (>= 2)
 Archs: x64
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-12-08 16:08:38 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-12-09 13:00:46 UTC; windows
 File: cliqueMS_1.19.3.zip
 
 Package: clock
@@ -1983,15 +1983,15 @@ Built: R 4.6.0; x86_64-w64-mingw32; 2026-04-23 22:39:24 UTC; windows
 File: ncdf4_1.24.zip
 
 Package: nlme
-Version: 3.1-172
+Version: 3.1-173
 Priority: recommended
 Depends: R (>= 3.6.0)
 Imports: graphics, stats, utils, lattice
 Suggests: MASS
 License: GPL (>= 2)
 Archs: x64
-Built: R 4.6.0; x86_64-w64-mingw32; 2026-11-01 04:09:57 UTC; windows
-File: nlme_3.1-172.zip
+Built: R 4.6.0; x86_64-w64-mingw32; 2026-12-09 03:51:26 UTC; windows
+File: nlme_3.1-173.zip
 
 Package: nnet
 Version: 7.3-21
@@ -2040,7 +2040,7 @@ Built: R 4.6.0; x86_64-w64-mingw32; 2026-11-01 04:09:18 UTC; windows
 File: parallelly_1.50.0.zip
 
 Package: patRoon
-Version: 3.1.0
+Version: 3.2.0
 Depends: R (>= 4.1.0)
 Imports: methods, checkmate (>= 1.8.5), Rcpp, VennDiagram, UpSetR,
         stats, utils, parallel, grid, graphics, RColorBrewer,
@@ -2063,8 +2063,8 @@ Suggests: RDCOMClient, metfRag, enviPick, nontarget, RAMClustR,
         InterpretMSSpectrum, RSirius
 License: GPL-3
 Archs: x64
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-12-08 16:09:33 UTC; windows
-File: patRoon_3.1.0.zip
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-12-09 13:01:45 UTC; windows
+File: patRoon_3.2.0.zip
 
 Package: pcaMethods
 Version: 2.4.0
@@ -3021,14 +3021,14 @@ Built: R 4.6.0; x86_64-w64-mingw32; 2026-04-23 22:39:31 UTC; windows
 File: signal_1.8-1.zip
 
 Package: slam
-Version: 0.1-56
+Version: 0.1-57
 Depends: R (>= 3.4.0)
 Imports: stats
 Enhances: Matrix, SparseM, spam
 License: GPL-2
 Archs: x64
-Built: R 4.6.0; x86_64-w64-mingw32; 2026-07-14 05:33:11 UTC; windows
-File: slam_0.1-56.zip
+Built: R 4.6.0; x86_64-w64-mingw32; 2026-12-09 03:47:24 UTC; windows
+File: slam_0.1-57.zip
 
 Package: snow
 Version: 0.4-4

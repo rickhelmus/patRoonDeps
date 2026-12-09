@@ -1585,7 +1585,7 @@ License: GPL (>= 3)
 Archs: x64
 
 Package: nlme
-Version: 3.1-172
+Version: 3.1-173
 Priority: recommended
 Depends: R (>= 3.6.0)
 Imports: graphics, stats, utils, lattice
@@ -1630,7 +1630,7 @@ License: LGPL (>= 2.1)
 Archs: x64
 
 Package: patRoon
-Version: 3.1.0
+Version: 3.2.0
 Depends: R (>= 4.1.0)
 Imports: methods, checkmate (>= 1.8.5), Rcpp, VennDiagram, UpSetR,
         stats, utils, parallel, grid, graphics, RColorBrewer,
@@ -2416,7 +2416,7 @@ License: GPL-2
 Archs: x64
 
 Package: slam
-Version: 0.1-56
+Version: 0.1-57
 Depends: R (>= 3.4.0)
 Imports: stats
 Enhances: Matrix, SparseM, spam
