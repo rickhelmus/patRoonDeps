@@ -195,7 +195,7 @@ numDeriv	2016.8-1.1
 openssl	3.0.0	
 otel	0.3.0	
 parallelly	1.50.0	
-patRoon	3.2.0	1df7be029cf857739f57517425ee50adc4f3f46e
+patRoon	3.2.0	350cd075ac1f669f98a997489a96fbc372b8caa7
 pcaMethods	2.4.0	
 pillar	1.11.1	
 pkgconfig	2.0.3	
@@ -225,7 +225,7 @@ R.methodsS3	1.8.2
 R.oo	1.27.1	
 R.utils	2.13.0	
 R6	2.6.1	
-ragg	1.5.2	
+ragg	1.6.0	
 RAMClustR	1.3.4	671f929d7bc1b49197661020ac226a224c6cddc7
 randomForest	4.7-1.2	
 ranger	0.18.0	
@@ -286,7 +286,7 @@ selectr	0.8-1
 Seqinfo	1.2.0	
 seriation	1.6.0	
 shape	1.4.6.1	
-shiny	1.15.0	
+shiny	1.16.0	
 shinyjs	2.1.1	
 signal	1.8-1	
 slam	0.1-57	
@@ -303,9 +303,9 @@ stringr	1.6.0
 styler	1.11.0	
 SummarizedExperiment	1.42.0	
 survival	3.8-13	
-svglite	2.2.2	
+svglite	2.3.0	
 sys	3.4.3	
-systemfonts	1.3.5	
+systemfonts	1.3.6	
 textshaping	1.1.0	
 tibble	3.3.1	
 tidyr	1.3.2	
@@ -319,7 +319,7 @@ tzdb	0.5.0
 UpSetR	1.4.1	
 utf8	1.2.6	
 uuid	1.2-2	
-vctrs	0.7.3	
+vctrs	0.7.4	
 VennDiagram	1.8.2	
 viridis	0.6.5	
 viridisLite	0.4.3	

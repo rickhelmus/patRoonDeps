@@ -1891,8 +1891,8 @@ Suggests: lobstr, testthat (>= 3.0.0)
 License: MIT + file LICENSE
 
 Package: ragg
-Version: 1.5.2
-Imports: systemfonts (>= 1.0.3), textshaping (>= 0.3.0)
+Version: 1.6.0
+Imports: systemfonts (>= 1.3.3), textshaping (>= 1.0.5.9000)
 LinkingTo: systemfonts, textshaping
 Suggests: covr, graphics, grid, testthat (>= 3.0.0)
 License: MIT + file LICENSE
@@ -2383,8 +2383,8 @@ Imports: stats, graphics, grDevices
 License: GPL (>= 3)
 
 Package: shiny
-Version: 1.15.0
-Depends: methods, R (>= 3.1.2)
+Version: 1.16.0
+Depends: methods, R (>= 3.2.0)
 Imports: bslib (>= 0.6.0), cachem (>= 1.1.0), cli, commonmark (>=
         2.0.0), fastmap (>= 1.1.1), fontawesome (>= 0.4.0), glue (>=
         1.3.2), grDevices, htmltools (>= 0.5.4), httpuv (>= 1.5.2),
@@ -2540,10 +2540,10 @@ License: LGPL (>= 2)
 Archs: x64
 
 Package: svglite
-Version: 2.2.2
+Version: 2.3.0
 Depends: R (>= 4.1)
 Imports: base64enc, cli, lifecycle, rlang (>= 1.1.0), systemfonts (>=
-        1.3.0), textshaping (>= 0.3.0)
+        1.3.3), textshaping (>= 1.1.0)
 LinkingTo: cpp11, systemfonts, textshaping
 Suggests: covr, fontquiver (>= 0.2.0), htmltools, knitr, rmarkdown,
         testthat (>= 3.0.0), xml2 (>= 1.0.0)
@@ -2557,12 +2557,12 @@ License: MIT + file LICENSE
 Archs: x64
 
 Package: systemfonts
-Version: 1.3.5
+Version: 1.3.6
 Depends: R (>= 3.2.0)
 Imports: base64enc, grid, jsonlite, lifecycle, tools, utils
 LinkingTo: cpp11 (>= 0.2.1)
 Suggests: covr, farver, ggplot2, graphics, knitr, ragg, rmarkdown,
-        svglite, testthat (>= 3.2.0)
+        svglite, testthat (>= 3.3.0), withr
 License: MIT + file LICENSE
 Archs: x64
 
@@ -2687,9 +2687,9 @@ License: MIT + file LICENSE
 Archs: x64
 
 Package: vctrs
-Version: 0.7.3
+Version: 0.7.4
 Depends: R (>= 4.0.0)
-Imports: cli (>= 3.4.0), glue, lifecycle (>= 1.0.3), rlang (>= 1.1.7)
+Imports: cli (>= 3.4.0), glue, lifecycle (>= 1.0.3), rlang (>= 1.3.0)
 Suggests: bit64, covr, crayon, dplyr (>= 0.8.5), generics, knitr,
         pillar (>= 1.4.4), pkgdown (>= 2.0.1), rmarkdown, testthat (>=
         3.0.0), tibble (>= 3.1.3), waldo (>= 0.2.0), withr, xml2,
